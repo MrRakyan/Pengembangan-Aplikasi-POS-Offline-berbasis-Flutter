@@ -1,0 +1,7 @@
+android: true
+ios: true
+windows:
+  generate: true
+  image_path: "assets/logo/icon.png"
+  icon_size: 48
+image_path: "assets/logo/icon.png"
